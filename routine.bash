@@ -14,7 +14,7 @@ dotnet build -tl:off -v:m --no-restore -c:release && \
 echo "----------------" && \
 echo "Running tests..." && \
 echo "----------------" && \
-dotnet test -tl:off -v:m --no-restore --no-build -c:release && \
+dotnet test -v:m --no-restore --no-build -c:release && \
 echo "----------------" && \
 echo "Publishing Nuget..." && \
 echo "----------------" && \
